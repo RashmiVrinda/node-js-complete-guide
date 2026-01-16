@@ -1,0 +1,64 @@
+Types of errors :
+
+#Syntax errors - 
+1,missing parenthesis in function all:
+for eg: const http = require('http';
+                     ^^^^^^
+
+SyntaxError: missing ) after argument list
+    at wrapSafe (node:internal/modules/cjs/loader:1691:18)
+    at Module._compile (node:internal/modules/cjs/loader:1734:20)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+2, Unclosed strings literal
+eg : let message = "hello; 
+
+3. Unproper usage of reserved keyword 
+eg :  let new = 5;
+
+
+
+4. Incorrect variable declaration 
+eg: const myVar; 
+
+Logic errors
+
+
+#Run time errors- 
+
+1, Reference Error(x is not defined)
+console,log(x);
+
+//Type error (num is not a function)
+let num =0;
+num();
+
+//Invalid Parse (syntax error)
+Let jsonString = "{name: 'John'}'; //Invalid Json single quote
+
+//File not found error (fs module)
+cons fs = require('fs');
+fs.readfileSync('nonexistentFile.txt'); //Throws error : ENOENT (File not found)
+
+# Logical errors
+ Let x = 5;
+ if (x = 10) { //Assignment instead of comparison
+ console.log ("x is 10"); //Incorrectly prints this
+}
+
+let arr = [1,2,3,4,5];
+for (let i =0, i=> arr.length : i++){
+
+    console.log(arr[i]); // prints undefined 
+}
+
+
+let num = "10"
+
+console.log(num + 5); // Expected results : 15 , 
